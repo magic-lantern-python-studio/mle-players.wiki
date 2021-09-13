@@ -29,7 +29,7 @@ Install the Qt Python bindings:
 pip install PySide2
 ````
 
-# Add Interpreter to Qt Creator
+# Add interpreter to Qt Creator
 
 A reference to the virtual environment must be added to the Qt Creator tool.
 
