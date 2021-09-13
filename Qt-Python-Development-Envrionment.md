@@ -1,4 +1,12 @@
-This page describes how to set up the Qt Python development Environment.
+This page describes how to set up the Qt Python development environment.
+
+# Dependencies
+
+The following components were used to set up the Qt Python tools.
+
+* Qt 5.15.2
+* Qt Creator 4.13.3
+* Python 3.7.3
 
 # Creating a virtual environment
 
