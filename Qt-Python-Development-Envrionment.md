@@ -23,4 +23,6 @@ pip install PySide2
 
 # Add Interpreter to Qt Creator
 
+A reference to the virtual environment must be added to the Qt Creator tool.
+
 TBD - Add Preferences instructions here.
