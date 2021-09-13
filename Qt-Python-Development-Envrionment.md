@@ -5,16 +5,22 @@ This page describes how to set up the Qt Python development Environment.
 The python venv module allows you to create a local, user-writeable copy of a python environment into which arbitrary modules can be installed and which can be removed after use:
 
 ````
-$ python -m venv testenv  # your interpreter could be called 'python3'
-$ source testenv/bin/activate
+$ python -m venv python-env  # your interpreter could be called 'python3'
+$ source python-env/bin/activate
 ````
 
 will create and use a new virtual environment, which is indicated by the command prompt changing.
 
 ## Install PySide2
 
+PySide is a Python binding of the cross-platform GUI toolkit Qt developed by The Qt Company, as part of the Qt for Python project.
+
 Install the Qt Python bindings:
 
 ````
 pip install PySide2
 ````
+
+# Add Interpreter to Qt Creator
+
+TBD - Add Preferences instructions here.
