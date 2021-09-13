@@ -7,6 +7,7 @@ The following components were used to set up the Qt Python tools.
 * Qt 5.15.2
 * Qt Creator 4.13.3
 * Python 3.7.3
+* PySide2 5.15.2
 
 # Creating a virtual environment
 
